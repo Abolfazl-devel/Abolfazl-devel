@@ -1,16 +1,18 @@
-## Hi there 👋
 
-<!--
-**Abolfazl-devel/Abolfazl-devel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# ABOLFAZL ABBASI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### WEB DEVELOPER | JavaScript • PHP • WordPress
+
+**Building modern websites, creative themes & digital experiences.**
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=9D4EDD&center=true&vCenter=true&width=600&lines=Web+Developer;JavaScript+%7C+PHP+%7C+WordPress;Turning+Ideas+Into+Reality" />
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-Abolfazl--devel-9D4EDD?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abolfazl-devel)
+
+</div>
+
+---

@@ -74,3 +74,31 @@ modern, responsive and user-friendly web experiences.
 ---
 
 
+---
+
+<h2 align="center">Tech Stack</h2>
+
+<div align="center">
+
+### Frontend Development
+
+<img src="https://skillicons.dev/icons?i=html,css,js" />
+
+<br/><br/>
+
+### CMS & Backend
+
+<img src="https://skillicons.dev/icons?i=wordpress,php" />
+
+<br/><br/>
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git" />
+
+</div>
+
+---
+
+
+

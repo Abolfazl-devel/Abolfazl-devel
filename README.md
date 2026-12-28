@@ -17,59 +17,60 @@
 
 ---
 
----
-
----
-
-
----
-
 <div align="center">
 
-<h2>
-  <span>About Me</span>
-</h2>
+<h2>About Me</h2>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=9D4EDD&height=2&section=header&width=180" width="180px" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=9D4EDD&height=2&section=header" width="120px" />
 
 <p>
-  I'm a <strong>Frontend Developer</strong> passionate about building
-  modern, responsive and user-friendly web experiences.
+I'm a <strong>Frontend Developer</strong> passionate about building
+modern, responsive and user-friendly web experiences.
 </p>
 
 </div>
 
 <br>
 
-<p>
-  <img src="https://img.shields.io/badge/01-9D4EDD?style=flat-square" />
-  Focused on Frontend Development.
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/02-9D4EDD?style=flat-square" />
-  Working with HTML, CSS and JavaScript.
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/03-9D4EDD?style=flat-square" />
-  Experienced in building websites with WordPress.
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/04-9D4EDD?style=flat-square" />
-  Familiar with PHP and Git.
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/05-9D4EDD?style=flat-square" />
-  Interested in modern UI, clean code and web technologies.
-</p>
-
-<p>
-  <img src="https://img.shields.io/badge/06-9D4EDD?style=flat-square" />
-  Always learning and improving my development skills.
-</p>
+<table>
+  <tr>
+    <td align="center" width="45">
+      <img src="https://img.shields.io/badge/01-9D4EDD?style=flat-square" />
+    </td>
+    <td>Focused on Frontend Development.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/02-9D4EDD?style=flat-square" />
+    </td>
+    <td>Working with HTML, CSS and JavaScript.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/03-9D4EDD?style=flat-square" />
+    </td>
+    <td>Experienced in building websites with WordPress.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/04-9D4EDD?style=flat-square" />
+    </td>
+    <td>Familiar with PHP and Git.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/05-9D4EDD?style=flat-square" />
+    </td>
+    <td>Interested in modern UI, clean code and web technologies.</td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://img.shields.io/badge/06-9D4EDD?style=flat-square" />
+    </td>
+    <td>Always learning and improving my development skills.</td>
+  </tr>
+</table>
 
 ---
+
 

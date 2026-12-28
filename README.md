@@ -19,9 +19,22 @@
 
 ---
 
+---
+
 ## About Me
 
-I'm a Frontend Developer passionate about building modern, responsive and user-friendly web experiences.
+<div align="center">
+
+<p>
+  I'm a <strong>Frontend Developer</strong> passionate about building
+  modern, responsive and user-friendly web experiences.
+</p>
+
+</div>
+
+<br>
+
+<div align="left">
 
 - Focused on Frontend Development.
 - Working with HTML, CSS and JavaScript.
@@ -29,3 +42,7 @@ I'm a Frontend Developer passionate about building modern, responsive and user-f
 - Familiar with PHP and Git.
 - Interested in modern UI, clean code and web technologies.
 - Always learning and improving my development skills.
+
+</div>
+
+---

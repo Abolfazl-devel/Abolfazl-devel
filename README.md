@@ -16,3 +16,16 @@
 </div>
 
 ---
+
+---
+
+## About Me
+
+I'm a Frontend Developer passionate about building modern, responsive and user-friendly web experiences.
+
+- Focused on Frontend Development.
+- Working with HTML, CSS and JavaScript.
+- Experienced in building websites with WordPress.
+- Familiar with PHP and Git.
+- Interested in modern UI, clean code and web technologies.
+- Always learning and improving my development skills.

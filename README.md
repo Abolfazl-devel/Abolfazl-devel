@@ -21,9 +21,16 @@
 
 ---
 
-## About Me
+
+---
 
 <div align="center">
+
+<h2>
+  <span>About Me</span>
+</h2>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=9D4EDD&height=2&section=header&width=180" width="180px" />
 
 <p>
   I'm a <strong>Frontend Developer</strong> passionate about building
@@ -34,15 +41,35 @@
 
 <br>
 
-<div align="left">
+<p>
+  <img src="https://img.shields.io/badge/01-9D4EDD?style=flat-square" />
+  Focused on Frontend Development.
+</p>
 
-- Focused on Frontend Development.
-- Working with HTML, CSS and JavaScript.
-- Experienced in building websites with WordPress.
-- Familiar with PHP and Git.
-- Interested in modern UI, clean code and web technologies.
-- Always learning and improving my development skills.
+<p>
+  <img src="https://img.shields.io/badge/02-9D4EDD?style=flat-square" />
+  Working with HTML, CSS and JavaScript.
+</p>
 
-</div>
+<p>
+  <img src="https://img.shields.io/badge/03-9D4EDD?style=flat-square" />
+  Experienced in building websites with WordPress.
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/04-9D4EDD?style=flat-square" />
+  Familiar with PHP and Git.
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/05-9D4EDD?style=flat-square" />
+  Interested in modern UI, clean code and web technologies.
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/06-9D4EDD?style=flat-square" />
+  Always learning and improving my development skills.
+</p>
 
 ---
+

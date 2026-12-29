@@ -100,7 +100,6 @@ modern, responsive and user-friendly web experiences.
 
 ---
 
-
 <h2 align="center">Featured Projects</h2>
 
 <div align="center">
@@ -109,92 +108,88 @@ modern, responsive and user-friendly web experiences.
 
 <br>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Bitcoin Theme</h3>
-      <p align="center">
-        A Persian landing page with a modern design.
-      </p>
-      <p align="center">
-        <a href="https://abolfazl-devel.github.io/Bitcoin-theme/">
-          <img src="https://img.shields.io/badge/LIVE_DEMO-9D4EDD?style=for-the-badge" />
-        </a>
-        <a href="https://github.com/Abolfazl-devel/Bitcoin-theme">
-          <img src="https://img.shields.io/badge/SOURCE_CODE-212121?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Morent</h3>
-      <p align="center">
-        A modern car rental website project.
-      </p>
-      <p align="center">
-        <a href="https://abolfazl-devel.github.io/Morent/">
-          <img src="https://img.shields.io/badge/LIVE_DEMO-9D4EDD?style=for-the-badge" />
-        </a>
-        <a href="https://github.com/Abolfazl-devel/Morent">
-          <img src="https://img.shields.io/badge/SOURCE_CODE-212121?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
+<div align="center">
 
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Nexcent</h3>
-      <p align="center">
-        A clean and modern landing page.
-      </p>
-      <p align="center">
-        <a href="https://abolfazl-devel.github.io/Nexcent/">
-          <img src="https://img.shields.io/badge/LIVE_DEMO-9D4EDD?style=for-the-badge" />
-        </a>
-        <a href="https://github.com/Abolfazl-devel/Nexcent">
-          <img src="https://img.shields.io/badge/SOURCE_CODE-212121?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3 align="center">Mohasebeh</h3>
-      <p align="center">
-        A tool-based theme project.
-      </p>
-      <p align="center">
-        <a href="https://abolfazl-devel.github.io/Mohasebeh/">
-          <img src="https://img.shields.io/badge/LIVE_DEMO-9D4EDD?style=for-the-badge" />
-        </a>
-        <a href="https://github.com/Abolfazl-devel/Mohasebeh">
-          <img src="https://img.shields.io/badge/SOURCE_CODE-212121?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-  </tr>
+<h3>Bitcoin Theme</h3>
 
-  <tr>
-    <td width="50%" valign="top">
-      <h3 align="center">Furniro Theme</h3>
-      <p align="center">
-        A modern furniture store website.
-      </p>
-      <p align="center">
-        <a href="https://abolfazl-devel.github.io/Furniro-Theme/">
-          <img src="https://img.shields.io/badge/LIVE_DEMO-9D4EDD?style=for-the-badge" />
-        </a>
-        <a href="https://github.com/Abolfazl-devel/Furniro-Theme">
-          <img src="https://img.shields.io/badge/SOURCE_CODE-212121?style=for-the-badge&logo=github&logoColor=white" />
-        </a>
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <p align="center">
-        More projects coming soon.
-      </p>
-    </td>
-  </tr>
-</table>
+A Persian landing page with a modern design.
 
+<a href="https://abolfazl-devel.github.io/Bitcoin-theme/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-9D4EDD?style=for-the-badge" />
+</a>&nbsp;
+<a href="https://github.com/Abolfazl-devel/Bitcoin-theme">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-212121?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+<br><br>
+
+<div align="center">
+
+<h3>Morent</h3>
+
+A modern car rental website project.
+
+<a href="https://abolfazl-devel.github.io/Morent/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-9D4EDD?style=for-the-badge" />
+</a>&nbsp;
+<a href="https://github.com/Abolfazl-devel/Morent">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-212121?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+<br><br>
+
+<div align="center">
+
+<h3>Nexcent</h3>
+
+A clean and modern landing page.
+
+<a href="https://abolfazl-devel.github.io/Nexcent/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-9D4EDD?style=for-the-badge" />
+</a>&nbsp;
+<a href="https://github.com/Abolfazl-devel/Nexcent">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-212121?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+<br><br>
+
+<div align="center">
+
+<h3>Mohasebeh</h3>
+
+A calculator project.
+
+<a href="https://abolfazl-devel.github.io/Mohasebeh/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-9D4EDD?style=for-the-badge" />
+</a>&nbsp;
+<a href="https://github.com/Abolfazl-devel/Mohasebeh">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-212121?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
+
+<br><br>
+
+<div align="center">
+
+<h3>Furniro Theme</h3>
+
+A modern furniture store website.
+
+<a href="https://abolfazl-devel.github.io/Furniro-Theme/">
+  <img src="https://img.shields.io/badge/LIVE_DEMO-9D4EDD?style=for-the-badge" />
+</a>&nbsp;
+<a href="https://github.com/Abolfazl-devel/Furniro-Theme">
+  <img src="https://img.shields.io/badge/SOURCE_CODE-212121?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+
+</div>
 
 
 

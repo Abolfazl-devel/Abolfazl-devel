@@ -192,4 +192,34 @@ A modern furniture store website.
 </div>
 
 
+<h2 align="center">Connect With Me</h2>
 
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=9D4EDD&height=2&width=150" width="150" />
+</div>
+
+<br>
+
+<div align="center">
+
+<a href="https://t.me/abolfazl_devel">
+  <img src="https://img.shields.io/badge/Telegram-9D4EDD?style=for-the-badge&logo=telegram&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://www.instagram.com/abolfazl.abbasi.dev/">
+  <img src="https://img.shields.io/badge/Instagram-9D4EDD?style=for-the-badge&logo=instagram&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://www.linkedin.com/in/abolfazl-abbasi-180a63458">
+  <img src="https://img.shields.io/badge/LinkedIn-9D4EDD?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://x.com/abbasifront">
+  <img src="https://img.shields.io/badge/X-9D4EDD?style=for-the-badge&logo=x&logoColor=white" />
+</a>
+&nbsp;
+<a href="https://farsi-theme.ir">
+  <img src="https://img.shields.io/badge/Website-9D4EDD?style=for-the-badge&logo=googlechrome&logoColor=white" />
+</a>
+
+</div>
